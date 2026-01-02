@@ -1,0 +1,10 @@
+apache-airflow==2.7.1
+pandas
+mysql-connector-python
+requests
+gspread
+oauth2client
+minio
+streamlit
+python-dotenv
+protobuf

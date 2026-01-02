@@ -1,0 +1,18 @@
+# --- SAMPAH SISTEM (Gak Guna) ---
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.git/
+.gitignore
+config/credentials.json
+config/.env
+.env
+credentials.json
+
+Dockerfile
+docker-compose.yml
+README.md
